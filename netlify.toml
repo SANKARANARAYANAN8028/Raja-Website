@@ -1,0 +1,11 @@
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+# React Router handles these paths in the browser.
+# Without this rewrite, Netlify returns 404 for /, /admin/login, and /projects/*.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

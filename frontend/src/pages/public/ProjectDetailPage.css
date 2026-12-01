@@ -1,0 +1,10 @@
+.project-detail h1 { font-size: clamp(32px, 5vw, 56px); }
+.hero-cover { width: 100%; max-height: 420px; object-fit: cover; border-radius: 24px; margin: 20px 0 32px; }
+.detail-grid { display: grid; grid-template-columns: 1.4fr 0.6fr; gap: 24px; }
+.project-detail p { color: var(--muted); line-height: 1.7; }
+.meta { padding: 22px; height: fit-content; }
+.media-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.media-item { padding: 12px; }
+@media (max-width: 900px) {
+  .detail-grid, .media-grid { grid-template-columns: 1fr; }
+}

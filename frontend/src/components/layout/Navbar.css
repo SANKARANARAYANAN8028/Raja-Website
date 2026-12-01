@@ -1,0 +1,98 @@
+.navbar {
+  position: fixed;
+  inset: 12px 0 auto;
+  z-index: 40;
+  padding-top: env(safe-area-inset-top);
+}
+.navbar-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  background: rgba(7, 17, 31, 0.88);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  backdrop-filter: blur(18px);
+}
+.logo {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  font-weight: 700;
+  flex: 0 0 auto;
+}
+.nav-links {
+  display: flex;
+  gap: 8px 14px;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.nav-links a {
+  color: var(--muted);
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+}
+.nav-links a:hover { color: white; }
+.admin-link {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+}
+.menu-btn {
+  display: none;
+  background: none;
+  border: 1px solid var(--line);
+  color: white;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 20px;
+}
+.nav-backdrop { display: none; }
+
+@media (max-width: 1100px) {
+  .menu-btn { display: grid; place-items: center; }
+  .nav-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    border: 0;
+    z-index: 1;
+  }
+  .nav-links {
+    display: none;
+    position: fixed;
+    z-index: 40;
+    top: calc(78px + env(safe-area-inset-top));
+    left: 14px;
+    right: 14px;
+    max-height: calc(100dvh - 100px - env(safe-area-inset-top));
+    overflow: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 12px;
+    background: #0d1b33;
+    border-radius: 20px;
+    border: 1px solid var(--line);
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a {
+    min-height: 48px;
+    padding: 0 12px;
+    border-radius: 12px;
+    font-size: 16px;
+  }
+  .nav-links a:hover { background: rgba(109, 94, 252, 0.16); }
+  .admin-link { justify-content: center; margin-top: 6px; }
+}

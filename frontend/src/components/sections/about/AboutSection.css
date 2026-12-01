@@ -1,0 +1,4 @@
+.about-card { padding: 28px; line-height: 1.75; }
+.about-card ul { padding-left: 18px; color: var(--muted); }
+.about-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.achievements { display: grid; gap: 10px; }

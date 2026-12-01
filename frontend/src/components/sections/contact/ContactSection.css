@@ -1,0 +1,9 @@
+.contact-card { padding: 24px; display: grid; gap: 12px; }
+.contact-card input, .contact-card textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--line);
+  color: white;
+  border-radius: 12px;
+  padding: 12px 14px;
+}

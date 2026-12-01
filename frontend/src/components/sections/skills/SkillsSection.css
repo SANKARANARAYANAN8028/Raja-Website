@@ -1,0 +1,10 @@
+.skill-groups { display: grid; gap: 20px; }
+.skill-group { padding: 24px; }
+.skill-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.skill-card { display: flex; gap: 12px; padding: 12px; border-radius: 16px; border: 1px solid transparent; transition: border 0.2s ease, transform 0.2s ease; }
+.skill-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+.skill-card p { margin: 6px 0 10px; color: var(--muted); font-size: 14px; }
+.skill-icon { color: var(--accent-2); }
+.bar { height: 6px; background: rgba(255,255,255,0.08); border-radius: 99px; overflow: hidden; }
+.bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+@media (max-width: 800px) { .skill-list { grid-template-columns: 1fr; } }

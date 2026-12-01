@@ -1,0 +1,29 @@
+.hero { min-height: 100vh; display: grid; align-items: center; overflow: hidden; }
+.hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 48px; align-items: center; }
+.hero h1 { font-size: clamp(42px, 7vw, 78px); margin: 0 0 12px; }
+.roles { min-height: 32px; color: var(--accent-2); font-weight: 600; }
+.intro { font-size: 18px; line-height: 1.7; max-width: 620px; }
+.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0; }
+.socials { display: flex; gap: 16px; color: var(--muted); font-size: 14px; }
+.portrait-wrap { display: grid; place-items: center; }
+.portrait, .placeholder {
+  width: min(360px, 100%);
+  aspect-ratio: 1;
+  border-radius: 36px;
+  object-fit: cover;
+  animation: reveal 0.8s ease both;
+  border: 1px solid var(--line);
+  box-shadow: 0 30px 80px rgba(109, 94, 252, 0.25);
+}
+.placeholder {
+  display: grid;
+  place-items: center;
+  font-size: 92px;
+  background: linear-gradient(160deg, #1a2a55, #6d5efc 70%);
+}
+.orb-a { width: 280px; height: 280px; background: var(--accent); top: 120px; right: 8%; }
+.orb-b { width: 180px; height: 180px; background: var(--accent-2); bottom: 80px; left: 8%; }
+.caret { opacity: 0.7; }
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+}
